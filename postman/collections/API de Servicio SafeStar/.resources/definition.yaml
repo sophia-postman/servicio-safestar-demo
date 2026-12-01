@@ -1,5 +1,4 @@
 $kind: collection
-name: API de Servicio SafeStar
 description: |-
   ## Overview
 
@@ -91,7 +90,7 @@ description: |-
 variables:
   baseUrl: "{{baseUrl}}"
 auth:
-  - id: 5045b506-bbae-4e75-aa24-2be4de618792
+  - id: 182ce946-b907-4c27-b851-b08bd4cc8c2b
     type: jwt
     name: jwt auth
     credentials:

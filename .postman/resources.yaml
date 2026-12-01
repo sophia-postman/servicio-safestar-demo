@@ -5,8 +5,7 @@ workspace:
 # Each entry here maps a local resource to one or more corresponding objects in Postman Cloud
 
 cloudResources:
-  collections:
-    ../postman/collections/API de Servicio SafeStar-1: 60661032-fe8cdfc2-2063-4e96-bf6f-9abce418da20
+  collections: { ../postman/collections/API de Servicio SafeStar: 60661032-fe8cdfc2-2063-4e96-bf6f-9abce418da20 }
   specs:
     ../postman/specs/API de Servicio SafeStar/index.yaml: f0e13c10-83ef-4a55-8ebe-eb11f275c549
 
