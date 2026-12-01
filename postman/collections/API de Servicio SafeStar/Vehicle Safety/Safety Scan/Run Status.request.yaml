@@ -4,6 +4,20 @@ method: GET
 headers:
   Accept: application/json
 pathVariables:
-  id: "1"
+  - key: id
+    value: "1"
+    $type: |-
+      {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "value"
+        ]
+      }
+settings: {}
 examples: ./.resources/Run Status.resources/examples
 order: 2000

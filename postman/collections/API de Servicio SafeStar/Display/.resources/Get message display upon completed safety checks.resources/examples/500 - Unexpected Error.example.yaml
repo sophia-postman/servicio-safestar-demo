@@ -3,8 +3,8 @@ request:
   url: "{{baseUrl}}/display"
   method: GET
   headers:
-    Content-Type: application/json
     Accept: application/json
+    Content-Type: application/json
 response:
   statusCode: 500
   statusText: Internal Server Error
@@ -18,6 +18,26 @@ response:
           "code": "UNEXPECTED_ERROR",
           "message": "An unexpected error occurred.",
           "details": {}
+        }
+      }
+    $type: |-
+      {
+        "type": "object",
+        "properties": {
+          "error": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string"
+              },
+              "message": {
+                "type": "string"
+              },
+              "details": {
+                "type": "object"
+              }
+            }
+          }
         }
       }
 order: 2000

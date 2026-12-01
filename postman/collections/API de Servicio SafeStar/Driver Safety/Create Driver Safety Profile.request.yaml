@@ -5,7 +5,21 @@ headers:
   Content-Type: application/json
   Accept: application/json
 pathVariables:
-  id: "1001"
+  - key: id
+    value: "{{$timestamp}}"
+    description: ""
+    $type: |-
+      {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "value"
+        ]
+      }
 body:
   type: json
   content: |-
@@ -31,5 +45,13 @@ body:
       "weather": 0,
       "ignoredWarnings": 0
     }
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test("Status code is 201", function () {
+          pm.response.to.have.status(201);
+      });
+    language: text/javascript
+settings: {}
 examples: ./.resources/Create Driver Safety Profile.resources/examples
 order: 1000

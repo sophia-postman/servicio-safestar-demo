@@ -9,7 +9,29 @@ request:
     id: "1001"
   body:
     type: json
-    content: "{}"
+    content: |-
+      {
+        "profileId": "1",
+        "driver": {
+          "firstName": "Alex",
+          "lastName": "Johnson",
+          "license": {
+            "issueDate": "2022-05-14",
+            "expiry": "2026-05-14",
+            "issuingState": "CA",
+            "restrictions": [
+              "B"
+            ]
+          },
+          "email": "alex.johnson@example.com"
+        },
+        "safetyScore": 100,
+        "hardStops": 0,
+        "speeding": 0,
+        "nightDrives": 0,
+        "weather": 0,
+        "ignoredWarnings": 0
+      }
 response:
   statusCode: 409
   statusText: Conflict
@@ -25,6 +47,34 @@ response:
           "details": {
             "driverId": 1002,
             "existingProfileId": "2"
+          }
+        }
+      }
+    $type: |-
+      {
+        "type": "object",
+        "properties": {
+          "error": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string"
+              },
+              "message": {
+                "type": "string"
+              },
+              "details": {
+                "type": "object",
+                "properties": {
+                  "driverId": {
+                    "type": "integer"
+                  },
+                  "existingProfileId": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
           }
         }
       }

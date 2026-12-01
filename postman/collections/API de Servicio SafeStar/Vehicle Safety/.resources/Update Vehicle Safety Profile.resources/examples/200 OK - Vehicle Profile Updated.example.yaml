@@ -39,4 +39,43 @@ response:
           "P0128"
         ]
       }
+    $type: |-
+      {
+        "type": "object",
+        "properties": {
+          "vin": {
+            "type": "string"
+          },
+          "tpms": {
+            "type": "string"
+          },
+          "tailLights": {
+            "type": "string"
+          },
+          "oilPressure": {
+            "type": "string"
+          },
+          "sensors": {
+            "type": "string"
+          },
+          "defrost": {
+            "type": "string"
+          },
+          "airbags": {
+            "type": "string"
+          },
+          "battery": {
+            "type": "string"
+          },
+          "newCode": {
+            "type": "boolean"
+          },
+          "activeCodes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
 order: 1000

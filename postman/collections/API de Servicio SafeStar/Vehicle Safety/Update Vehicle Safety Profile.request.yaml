@@ -5,12 +5,35 @@ headers:
   Content-Type: application/json
   Accept: application/json
 pathVariables:
-  id: "1002"
+  - key: id
+    value: "1002"
+    $type: |-
+      {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "value"
+        ]
+      }
 body:
   type: json
   content: |-
     {
       "newCode": false
     }
+  $type: |-
+    {
+      "type": "object",
+      "properties": {
+        "newCode": {
+          "type": "boolean"
+        }
+      }
+    }
+settings: {}
 examples: ./.resources/Update Vehicle Safety Profile.resources/examples
 order: 4000
