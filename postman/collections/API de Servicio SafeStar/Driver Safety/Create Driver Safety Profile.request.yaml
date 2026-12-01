@@ -6,7 +6,8 @@ headers:
   Accept: application/json
 pathVariables:
   - key: id
-    value: "1001"
+    value: "{{$timestamp}}"
+    description: ""
     $type: |-
       {
         "type": "object",
